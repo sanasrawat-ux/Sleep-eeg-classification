@@ -51,7 +51,7 @@ Wake (0.90), N3 (0.85) and N2 (0.79) were classified well. N1 was the weakest st
 
 ## Interpretation
 
-- Testing on unseen people lowered balanced accuracy by about 6 points relative to a random split. The gap is modest, and per-subject accuracy varied from 0.68 to 0.84, which is consistent with some individual variability in the EEG signal.
+- Testing on unseen people lowered balanced accuracy by about 7 points relative to a random split. The gap is modest, and per-subject accuracy varied from 0.68 to 0.84, which is consistent with some individual variability in the EEG signal.
 - Errors concentrated in N1. N1 is a transitional stage, and in Figure 1 it resembles REM in theta power, so band power alone may not contain enough information to separate it. This is a hypothesis, not something this project tested. Information such as eye movements, muscle tone or the surrounding sequence of epochs might help.
 
 ## Limitations
